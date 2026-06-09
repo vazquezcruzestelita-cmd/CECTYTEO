@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CECyTEO - Inicio</title>
+
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <style>
+
+        /* =========================
+           ESTILO GENERAL
+        ========================== */
+
+        body{
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #0F172A, #1E293B);
+            color: white;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header{
+            background-color: rgba(15, 23, 42, 0.95);
+            padding: 20px;
+            border-bottom: 4px solid #22C55E;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .header-container{
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .header-container img{
+            width: 130px;
+            margin-right: 25px;
+        }
+
+        h1{
+            font-size: 36px;
+            color: #F8FAFC;
+            letter-spacing: 1px;
+        }
+
+        /* =========================
+           MENU
+        ========================== */
+
+        nav{
+            background-color: #1E293B;
+            padding: 18px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li{
+            margin: 10px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+            background-color: #2563EB;
+            padding: 12px 22px;
+            border-radius: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0px 0px 10px rgba(37,99,235,0.4);
+        }
+
+        nav ul li a:hover{
+            background-color: #22C55E;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0px 0px 15px rgba(34,197,94,0.5);
+        }
+
+        /* =========================
+           MAIN
+        ========================== */
+
+        main{
+            width: 88%;
+            margin: auto;
+            margin-top: 40px;
+            background-color: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 35px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0px 0px 25px rgba(0,0,0,0.4);
+        }
+
+        h2{
+            text-align: center;
+            font-size: 45px;
+            color: #38BDF8;
+            margin-bottom: 35px;
+        }
+
+        /* =========================
+           VIDEO
+        ========================== */
+
+        video{
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+            border: 3px solid #22C55E;
+        }
+
+        /* =========================
+           MISION Y VISION
+        ========================== */
+
+        .contenedor{
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 45px;
+            gap: 25px;
+        }
+
+        .columnas{
+            flex: 1;
+            min-width: 300px;
+            background-color: rgba(255,255,255,0.07);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+            line-height: 1.9;
+            text-align: justify;
+            transition: 0.3s;
+            border-left: 6px solid #22C55E;
+        }
+
+        .columnas:hover{
+            transform: translateY(-5px);
+            background-color: rgba(255,255,255,0.12);
+        }
+
+        .columnas strong{
+            display: block;
+            text-align: center;
+            font-size: 28px;
+            color: #38BDF8;
+            margin-bottom: 18px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer{
+            background-color: #020617;
+            margin-top: 50px;
+            padding: 25px;
+            text-align: center;
+            font-size: 17px;
+            color: #CBD5E1;
+            border-top: 4px solid #22C55E;
+        }
+
+        footer p{
+            margin: 10px;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media screen and (max-width: 900px){
+
+            .contenedor{
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .columnas{
+                width: 90%;
+            }
+
+            h1{
+                font-size: 28px;
+                text-align: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <div class="header-container">
+
+            <img src="imagen/logo.jpeg" alt="Logo">
+
+            <h1>
+                COLEGIO DE ESTUDIOS CIENTÍFICOS Y TECNOLÓGICOS
+                DEL ESTADO DE OAXACA
+            </h1>
+
+        </div>
+
+    </header>
+
+    <!-- MENÚ -->
+
+    <nav>
+
+        <ul>
+
+            <!-- CAMBIADO -->
+            <li><a href="index.html.html">INICIO</a></li>
+
+            <li><a href="Inscripciones.html.html">INSCRIPCIONES</a></li>
+
+            <li><a href="becas.html.html">BECAS</a></li>
+
+            <li><a href="docentes.html.html">DOCENTES</a></li>
+
+            <li><a href="actividades.html.html">ACTIVIDADES</a></li>
+
+            <li><a href="pec.html.html">PEC</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- CONTENIDO -->
+
+    <main>
+
+        <h2>
+            Bienvenidos al CECyTE EMSaD #45 de San Pablo Tijaltepec
+        </h2>
+
+        <!-- VIDEO -->
+
+        <video controls poster="imagen/todo_a_un_clic.jpg">
+
+            <source
+                src="video/escuela.mp4"
+                type="video/mp4">
+
+        </video>
+
+        <!-- MISION Y VISION -->
+
+        <section class="contenedor">
+
+            <div class="columnas">
+
+                <strong>MISIÓN</strong>
+
+                Ofrecer a la población oaxaqueña educación media superior
+                en modalidades de bachillerato tecnológico bivalente y
+                bachillerato general, permitiendo a los estudiantes
+                continuar sus estudios de nivel superior y desarrollarse
+                profesionalmente, contribuyendo al crecimiento social y
+                económico del estado de Oaxaca.
+
+            </div>
+
+            <div class="columnas">
+
+                <strong>VISIÓN</strong>
+
+                Consolidar al CECyTEO como una institución educativa de
+                excelencia en el nivel medio superior, destacando por su
+                calidad académica, innovación tecnológica y compromiso
+                con la formación integral de los estudiantes.
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Todos los derechos reservados © CECyTEO</p>
+
+        <p>Ubicación: San Pablo Tijaltepec, Oaxaca</p>
+
+        <p>Facebook: CECyTE EMSaD 45</p>
+
+        <p>Correo: emsad45@gmail.com</p>
+
+        <p>WhatsApp: 951 158 3906</p>
+
+    </footer>
+
+</body>
+</html>

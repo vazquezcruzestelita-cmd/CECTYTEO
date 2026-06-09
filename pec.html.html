@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PEC - Una Manita de Gato</title>
+
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <style>
+
+        /* =========================
+           ESTILO GENERAL
+        ========================== */
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #0F172A, #1E293B);
+            color: white;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header{
+            background: rgba(15, 23, 42, 0.96);
+            padding: 22px 40px;
+            border-bottom: 5px solid #22C55E;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.5);
+        }
+
+        .header-container{
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .header-container img{
+            width: 120px;
+            border-radius: 18px;
+            background-color: white;
+            padding: 6px;
+            box-shadow: 0px 0px 15px rgba(255,255,255,0.2);
+        }
+
+        .header-container h1{
+            font-size: 40px;
+            color: #F8FAFC;
+            letter-spacing: 2px;
+        }
+
+        /* =========================
+           MENU
+        ========================== */
+
+        nav{
+            background-color: #1E293B;
+            padding: 18px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+        }
+
+        nav ul{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            padding: 12px 22px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #2563EB, #38BDF8);
+            transition: 0.3s;
+            box-shadow: 0px 0px 12px rgba(37,99,235,0.5);
+        }
+
+        nav ul li a:hover{
+            background: linear-gradient(135deg, #22C55E, #16A34A);
+            transform: translateY(-4px);
+        }
+
+        /* =========================
+           MAIN
+        ========================== */
+
+        main{
+            width: 90%;
+            margin: 45px auto;
+        }
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero{
+            background: rgba(255,255,255,0.06);
+            padding: 60px;
+            border-radius: 35px;
+            text-align: center;
+            box-shadow: 0px 0px 25px rgba(0,0,0,0.4);
+            margin-bottom: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before{
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(56,189,248,0.15);
+            border-radius: 50%;
+            top: -100px;
+            right: -80px;
+        }
+
+        .hero h2{
+            font-size: 60px;
+            color: #38BDF8;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .hero p{
+            font-size: 22px;
+            line-height: 1.9;
+            color: #CBD5E1;
+            max-width: 950px;
+            margin: auto;
+            position: relative;
+        }
+
+        /* =========================
+           INFORMACION
+        ========================== */
+
+        .info{
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .bloque{
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 30px;
+            padding: 30px;
+            transition: 0.3s;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+            border-left: 6px solid #22C55E;
+        }
+
+        .bloque:hover{
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.10);
+        }
+
+        .bloque img{
+            width: 340px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid #38BDF8;
+            box-shadow: 0px 0px 15px rgba(56,189,248,0.4);
+        }
+
+        .contenido{
+            flex: 1;
+        }
+
+        .contenido h3{
+            font-size: 38px;
+            color: #38BDF8;
+            margin-bottom: 18px;
+        }
+
+        .contenido p{
+            font-size: 19px;
+            line-height: 1.9;
+            color: #E2E8F0;
+            text-align: justify;
+        }
+
+        /* =========================
+           GALERIA
+        ========================== */
+
+        .galeria{
+            margin-top: 70px;
+        }
+
+        .galeria h2{
+            text-align: center;
+            font-size: 48px;
+            color: #38BDF8;
+            margin-bottom: 40px;
+        }
+
+        .imagenes{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .imagenes img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid #22C55E;
+            transition: 0.3s;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+        }
+
+        .imagenes img:hover{
+            transform: scale(1.05);
+            border-color: #38BDF8;
+        }
+
+        /* =========================
+           FRASE FINAL
+        ========================== */
+
+        .final{
+            margin-top: 70px;
+            background: rgba(255,255,255,0.05);
+            padding: 45px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+            border-top: 5px solid #38BDF8;
+        }
+
+        .final h2{
+            font-size: 42px;
+            color: #38BDF8;
+            margin-bottom: 20px;
+        }
+
+        .final p{
+            font-size: 20px;
+            line-height: 1.9;
+            color: #CBD5E1;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        footer{
+            margin-top: 70px;
+            background: #020617;
+            text-align: center;
+            padding: 35px;
+            border-top: 5px solid #22C55E;
+        }
+
+        footer p{
+            margin: 10px;
+            color: #CBD5E1;
+            font-size: 17px;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media screen and (max-width: 950px){
+
+            .bloque{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .bloque img{
+                width: 100%;
+                height: auto;
+            }
+
+            .header-container{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero{
+                padding: 40px 25px;
+            }
+
+            .hero h2{
+                font-size: 42px;
+            }
+
+            .hero p{
+                font-size: 18px;
+            }
+
+            .contenido h3{
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-container">
+
+            <img src="imagen/logo.jpeg" alt="Logo">
+
+            <h1>PROYECTO PEC</h1>
+
+        </div>
+
+    </header>
+
+    <!-- MENU -->
+
+    <nav>
+
+        <ul>
+
+            <li><a href="Inscripciones.html.html">INICIO</a></li>
+
+            <li><a href="Inscripciones.html.html">INSCRIPCIONES</a></li>
+
+            <li><a href="becas.html.html">BECAS</a></li>
+
+            <li><a href="docentes.html.html">DOCENTES</a></li>
+
+            <li><a href="actividades.html.html">ACTIVIDADES</a></li>
+
+            <li><a href="pec.html.html">PEC</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <h2>“Una Manita de Gato”</h2>
+
+            <p>
+                Proyecto ecológico realizado por estudiantes del
+                CECyTE EmSAD #45 con el propósito de mejorar,
+                embellecer y conservar las áreas verdes e instalaciones
+                escolares, fomentando el trabajo en equipo y el cuidado
+                del medio ambiente.
+            </p>
+
+        </section>
+
+        <!-- INFORMACION -->
+
+        <section class="info">
+
+            <!-- BLOQUE 1 -->
+
+            <div class="bloque">
+
+                <img src="imagen/planta.jpeg" alt="Siembra de plantas">
+
+                <div class="contenido">
+
+                    <h3>Siembra de Plantas</h3>
+
+                    <p>
+                        Los alumnos participaron llevando plantas,
+                        flores y materiales ecológicos para sembrarlos
+                        en distintas áreas de la institución. Esta actividad
+                        ayudó a mejorar el entorno escolar y fortalecer
+                        la conciencia ambiental dentro de la comunidad educativa.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- BLOQUE 2 -->
+
+            <div class="bloque">
+
+                <img src="imagen/limpieza.jpeg" alt="Limpieza escolar">
+
+                <div class="contenido">
+
+                    <h3>Limpieza y Mantenimiento</h3>
+
+                    <p>
+                        Se realizaron jornadas de limpieza en jardines,
+                        patios y espacios comunes, promoviendo valores
+                        como la responsabilidad, disciplina y trabajo colaborativo.
+                        Los estudiantes participaron activamente en el cuidado
+                        y mantenimiento de la escuela.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- BLOQUE 3 -->
+
+            <div class="bloque">
+
+                <img src="imagen/trabajo.jpeg" alt="Áreas verdes renovadas">
+
+                <div class="contenido">
+
+                    <h3>Áreas Verdes Renovadas</h3>
+
+                    <p>
+                        Gracias al esfuerzo de los estudiantes y docentes,
+                        se lograron mejorar distintas áreas verdes de la escuela,
+                        creando espacios más limpios, agradables y armoniosos
+                        para toda la comunidad educativa.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIA -->
+
+        <section class="galeria">
+
+            <h2>Galería del Proyecto</h2>
+
+            <div class="imagenes">
+
+                <img src="imagen/nico.jpeg" alt="Galería 1">
+
+                <img src="imagen/galeria 1.jpeg" alt="Galería 2">
+
+                <img src="imagen/trabajo.jpeg" alt="Galería 3">
+
+                <img src="imagen/ultimo.jpeg" alt="Galería 4">
+
+            </div>
+
+        </section>
+
+        <!-- FINAL -->
+
+        <section class="final">
+
+            <h2>Compromiso con la Escuela</h2>
+
+            <p>
+                “Una Manita de Gato” representa el compromiso de los
+                estudiantes con el bienestar de la institución,
+                fortaleciendo valores como la cooperación,
+                el respeto, la responsabilidad y el cuidado del medio ambiente,
+                construyendo un espacio escolar más limpio y agradable para todos.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>Ubicación: San Pablo Tijaltepec, Oaxaca</p>
+
+        <p>Facebook: CECyTE EMSaD 45</p>
+
+        <p>Correo: emsad45@gmail.com</p>
+
+        <p>WhatsApp: 951 158 3906</p>
+
+    </footer>
+
+</body>
+
+</html>
